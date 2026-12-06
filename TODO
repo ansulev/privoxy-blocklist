@@ -1,0 +1,8 @@
+Chech the current AdBlock Plus list
+Add es_ES, es_CA, de_DE, bg_BG, ru_RU filters on demand
+Add AdGuard lists, Blokada, OPNSense, Protisec Lists
+Remove redundancy of sources
+Export the list as dnscrypt-proxy blocked list.
+Refactor to create block/allow lists for more tools/routers
+Add additional lang list and dangerow sites
+Publish first aio-blocklist creator version for test
